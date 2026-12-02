@@ -273,7 +273,7 @@ function submitFeedbackForm(event) {
     }).catch(function () {
         status.className = "popup-status alert alert-danger py-1 px-2 mb-2";
         status.textContent = (
-            "Ошибка отправки! Проверьте URL эндпоинта в action формы."
+            "Ошибка отправки! Попробуйте еще раз позже."
         );
         submitBtn.disabled = false;
     });
